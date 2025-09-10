@@ -1,0 +1,381 @@
+
+/* Laptop */
+@media screen and (max-width:1200px){
+    #benner-contain h1{
+    font-size:48px ;
+    
+    }
+    #benner-contain p{
+    font-size: 15px;
+    margin-top: 170px;
+    
+    }
+
+    .card{
+    height: 350px;
+    padding-top: 50px;
+    }
+
+    .card h2{
+    margin-top: 60px;
+    margin-bottom: 30px;
+    font-size: 20px;
+    }
+
+    .card p{
+    padding: 20px;
+    word-spacing: 5px;
+    }
+
+    #contain-card{
+    gap: 40px;
+    
+    }
+    /* block 3 = same disign*/
+    /* block 4 */
+
+    #country-name h2 {
+    padding: 30px;
+    margin-left: 30px;
+    }
+
+    #country-name {
+    gap: 40px;
+    }
+
+    .btn {
+    font-size: 20px;
+    }
+
+    /* block 5 */
+
+    #rev1 p, #rev2 p{
+    font-size: 20px;
+
+    }
+
+}
+
+/* Taplet pc  */
+@media  screen and (max-width:992px) {
+    #benner-contain h1{
+    font-size:38px ;
+        
+    }
+    #benner-contain p{
+    font-size: 13px;
+    margin-top: 150px;
+    
+    }
+
+    .heading h2{
+    font-size: 35px;
+    margin-bottom: 40px;
+    }
+    .heading h5{
+    font-size: 18px;
+    margin-bottom: 15px;
+
+    }
+
+    #contain-card{
+    gap: 70px;}
+
+    .card{
+    height: 250px;
+    padding-top: 30px;
+    }
+
+    .card img{
+    width: 60px;
+    }
+
+    .card h2{
+    margin-top: 30px;
+    margin-bottom: 20px;
+    font-size: 15px;
+    }
+
+    .card p{
+    padding: 20px;
+    word-spacing: 3px;
+    font-size: 10px;
+    }
+
+    /* block 3 */
+    .contain p {
+    font-size: 11px;
+    margin-top: 15px;
+    text-align: justify;
+    }
+
+    #story-contain {
+    padding: 40px;
+    }
+
+    .contain h2{
+        margin: 0px 0px 15px 0px;
+    }
+
+    /* block 4 */
+
+    #country-name h2 {
+    padding: 20px;
+    font-size: 20px;
+    }
+
+    #country-name {
+    gap: 25px;
+    }
+
+    .btn {
+    font-size: 15px;
+    }
+
+    /* block 5 */
+
+    #rev1 p, #rev2 p{
+    font-size: 15px;
+
+    }
+    /* block 6 */
+
+    footer{
+    margin-top: 300px;
+    }
+
+    #end{
+    font-size: 15px;
+    
+    }
+
+    #end #nav{
+    gap:20px;
+    width: 150px;
+    }
+
+
+}
+
+
+
+/* androide medium display */
+
+@media screen and (max-width:700px) {
+    #benner-contain h1{
+    font-size:33px ;
+    
+    }
+
+    #benner-contain p{
+    margin-top: 80px;
+    
+    }
+
+    .btn{
+    padding: 10px 15px ;
+
+    }
+    
+    .btn-watch{
+    padding: 10px 10px ;
+
+    }
+
+    .heading h2{
+    font-size: 25px;
+    margin-bottom: 35px;
+    }
+
+    .heading h5{
+    font-size: 13px;
+    margin-bottom: 10px;
+
+    }
+
+    #contain-card{
+    display: flex;
+    justify-content: space-between;
+    gap: 35px;
+    }
+
+    /* block 3 */
+
+    #story-contain {
+    padding: 35px;
+    }
+
+    .contain p {
+    font-size: 10px;
+    margin-top: 15px;
+    }
+
+    .contain h2 {
+    font-size: 27px;
+    margin: 0px 0px 15px 0px;
+    }
+
+    /* block 4 */
+    #country-name h2 {
+    padding: 15px;
+    margin-left: 10px;
+    font-size:15px ;
+    }
+
+    #country-name {
+    gap: 10px;
+    }
+
+    .btn {
+    font-size: 10px;
+    }
+   
+    /* block 5 */
+
+    #rev1 p, #rev2 p{
+    font-size: 12px;
+
+    }
+
+    /* block 6 */
+
+    footer{
+    margin-top: 250px;
+    }
+
+    #end{
+    font-size: 13px;
+    
+    }
+
+    #end #nav{
+    gap:25px;
+    width: 150px;
+    }
+
+
+}
+
+
+/* andeoide small display */
+@media screen and (max-width:576px) {
+
+    #benner{
+        flex-direction: column-reverse;
+    }
+
+    #benner-contain{
+    width: 100%;
+    
+    }
+
+    #benner-img{
+    width: 100%;
+    margin-bottom: 30px;
+    }
+
+
+    #benner-contain h1{
+        font-size: 30px;
+    }
+
+    #benner-contain p{
+    
+    margin-top: 70px;
+    
+    }
+
+    /* block 2 */
+
+    .heading h2{
+    font-size: 20px;
+    text-align: center;
+    
+    }
+
+    .heading h5{
+    font-size: 10px;
+
+    }
+
+    #contain-card{
+    gap: 70px;
+    flex-direction: column;
+    align-items: center;
+    }
+
+    .card{
+    width: 300px;
+    }
+
+    /* block 3 */
+
+    #story-contain {
+    padding: 25px;
+    }
+
+    .contain p {
+    font-size: 8px;
+    
+    }
+
+    .contain h2 {
+    font-size: 15px;
+    }
+
+    .btn{
+    font-size: 10px;
+    margin-top: 20px;
+
+    }
+    /* block 4 */
+    #country-name h2 {
+    padding: 10px;
+    margin-left: 10px;
+    font-size: 10px;
+    }
+
+    #country-name {
+    gap: 10px;
+    }
+
+    .btn {
+    font-size: 10px;
+    }
+
+    .heading h2{
+    font-size: 15px;
+    text-align: center;
+    
+    }
+
+    .heading h5{
+    font-size: 8px;
+    letter-spacing: 3px;
+    }
+
+    /* block 5 */
+    #rev1 p, #rev2 p{
+    font-size: 10px;
+
+    }
+
+    /* block 6 */
+
+    footer{
+    margin-top: 140px;
+    }
+
+    #end{
+    font-size: 7px;
+    
+    }
+
+    #end #nav{
+    gap:20px;
+    width: 100px;
+    }
+
+
+    
+}
